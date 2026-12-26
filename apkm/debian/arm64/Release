@@ -1,0 +1,8 @@
+Origin: APKM
+Label: APKM
+Suite: stable
+Architectures: arm64 all
+Date: Sat, 26 Dec 2026 13:59:48 +0000
+SHA256:
+ c32f35834d4d4dbaa9de9b0b18bdec9f9ff8df570dca7a827641518632dea8a5 7740 Packages
+ ebd387c5aca22d6efad39d939d50dadda80446983fd807eb616351468598f2aa 1821 Packages.gz

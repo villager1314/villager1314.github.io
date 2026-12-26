@@ -1,0 +1,225 @@
+Package: apkm
+Version: 0.1.0-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.1.0-1_all.deb
+Size: 14468
+MD5sum: 005709b740b226f89ce2a99900c7e146
+SHA1: c170d8df450ad4bdd5e716e26d952fcfdddcaf73
+SHA256: b6780c662ddabde9cfda9042264bd84d87aff0babe2d532249343b6199f7e59b
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.2.0-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.2.0-1_all.deb
+Size: 19314
+MD5sum: 539f132cb0ed9a63d443b8c6ece13885
+SHA1: c2f9d16dff5529f962d2a336e88367de02b16f7b
+SHA256: 997a994f55c97173c7f5b7e961e42e7bf0273477ce320d1e6f3344d36bab2609
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.3.0-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.3.0-1_all.deb
+Size: 20162
+MD5sum: c9d16585397d886b0bede0f91a1ea496
+SHA1: 9fe050bdeac6953c963720fe8ae5d4ff32bfaa98
+SHA256: 9964a6f4ccf94c24099d20d0a7bfeac0eb4afed0cbf8f5f139e3987ecbd54101
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.3.1-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.3.1-1_all.deb
+Size: 20590
+MD5sum: 5aeae4ded97054747bdb41d0a689d471
+SHA1: cb0e0d6b20b488c405cd9e5a23c505f0fb5ad2df
+SHA256: 1cab7b5cb0dac578ab7c914b409a4b16759e3452e5105cf4dbcecef7e09ea106
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.3.2-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.3.2-1_all.deb
+Size: 20652
+MD5sum: f914a031e72aa2d348714cb50b96b9f1
+SHA1: efffcc6f1ec7bde3eba0653ffab064234e880455
+SHA256: 61546f89d077ed9c8e79cc6b900e7b34fbbf58dc5e185b984a6b3a589c7045df
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.3.3-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.3.3-1_all.deb
+Size: 22186
+MD5sum: b6a46349063304351f7b7a53363d5aaa
+SHA1: 3038e54833b8db7e07b604f9a2c10d2dd3aeaf54
+SHA256: 8e7e797c091de0075f534dc1c339fae7b9a500ed3a2dbff1275aa58b91804baa
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.3.4-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.3.4-1_all.deb
+Size: 22176
+MD5sum: d1a9ff8b8dc8fba57f17fe2a5875c228
+SHA1: 825472deff13e28285193fe7f3b1aac538621846
+SHA256: 8688952b4f28d5fec42e9d38a5a8b80ad38a55674d185a5739f7934e4ee32746
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.3.5-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.3.5-1_all.deb
+Size: 22096
+MD5sum: 60d601908a22b2de6bfb96b4425caef3
+SHA1: ce2c40ed91b1d6171574c7e4620cfcbb56b2a520
+SHA256: c25b538b819417256b1b9d6a83e5b6a34625c8c960bd59d592cf257e8e836dda
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.4.0-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.4.0-1_all.deb
+Size: 26982
+MD5sum: 0525ca5dfcdf2d13c81fd86d31add2c6
+SHA1: 99ee914d05e3a17c7cf44065dfd7e113c5c75b9e
+SHA256: 2901ddbb50172d453d8f5f241141f1d28d336b26f5a4a4691216fd7a2dcae2ef
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.4.1-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.4.1-1_all.deb
+Size: 27144
+MD5sum: e3db9ded7113647221d48b68f65661c8
+SHA1: 56402d8bc89bea0a4029291ea9ffd07ce9a37915
+SHA256: d7537a9b3b3e6b8094e8e48f6bb11ae9982aafd9f52b3a4cee10920902c69b05
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.4.2-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.4.2-1_all.deb
+Size: 27444
+MD5sum: 5341e4e687de3e22517ccf22577496d6
+SHA1: 4f882a096431c963f3717c1ec2f38004488e9b99
+SHA256: e0c8d1feea0282a6fecc470f0f5fd7a89cd0fbd76a6d999773bc08c05fe1c55a
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.5.0-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.5.0-1_all.deb
+Size: 32340
+MD5sum: ed21580fc1b45d1f7603c7193af57a80
+SHA1: cbb95cd364bfbf6bfea486d4de8847bae2597469
+SHA256: 5a74cb0c79db77206d4ff5af7ae5445f2df8592b36f8698f7ddd4156fa5b610c
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.5.1-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.5.1-1_all.deb
+Size: 33348
+MD5sum: a6eafd9be7d0375f350cf06d934d7db2
+SHA1: 2486aa0cb6bb6681d27608f0df7b9fb84179095e
+SHA256: 84883029dfabfc289ce337eac06f3bf60b46896e43a58333667667d309794ac5
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.5.2-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.5.2-1_all.deb
+Size: 39936
+MD5sum: b9aa1ee5583dd0a2e35cd6862d2ac6c4
+SHA1: fc307287e82f3ed89a0b27495cb9c21478419e66
+SHA256: b989e3df8169a4fed974877ca249638a46e33e100b11f820aa8c4e6d0d86bdae
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+
+Package: apkm
+Version: 0.5.3-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python3 (>= 3.9), adb, gpgv
+Filename: ./apkm_0.5.3-1_all.deb
+Size: 39948
+MD5sum: 89404fd5cda3adfad9a908e58f86ab5b
+SHA1: 9ec4fff0dd69b35d991454a177440177f2e653b6
+SHA256: dc0f5f1111ba6b6c77a820493aa1edec85b457002196683b14b1ac18f53d1e7e
+Section: utils
+Priority: optional
+Description: Signed APK repository client and Android installer
+ Provides apkm and apkg commands for ADB and Android host root installation.
+

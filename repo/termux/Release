@@ -1,0 +1,8 @@
+Origin: APKM-Termux
+Label: APKM-Termux
+Suite: stable
+Architectures: aarch64 x86_64 all
+Date: Sat, 26 Dec 2026 13:59:55 +0000
+SHA256:
+ d93d65b87b4089ab59e6f1a811379dc17c7693d04792a47e99050b378855e509 8790 Packages
+ afca4b24d95b53bb86a602a1cf0fb72466cc7aa9ab2046d8a724b8c5d0d14554 1887 Packages.gz

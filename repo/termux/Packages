@@ -1,0 +1,255 @@
+Package: apkm
+Version: 0.1.0-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.1.0-1_all.deb
+Size: 13622
+MD5sum: 9013fc342c89e78b05035e017b3abb5a
+SHA1: 078a0a91c2e3bb1adfb7021d86db627b586672de
+SHA256: 451acfea305738f095e853f4d0c4f94ffeabef8b5303411ea3b0f648104b0198
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.2.0-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.2.0-1_all.deb
+Size: 18252
+MD5sum: ad26bbb99a86c18d36dc82b1b0d9d9b4
+SHA1: 3e3c93bde4168d499df6d57de5d428ce90f4cb12
+SHA256: b0e96ece242a11d2338cfc5a720c42846935349ca389db94a1e68007871f09e5
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.3.0-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.3.0-1_all.deb
+Size: 20380
+MD5sum: 0079ae35a33940756fdb37430c8379f5
+SHA1: eb5ce3166fb7d06eded0884ddbb1eeebb0b64587
+SHA256: bcab7562aef2e036a56679346cb00effbb53850f65860bc6bd3d79688bbe2958
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.3.1-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.3.1-1_all.deb
+Size: 20854
+MD5sum: 0135ba73516a5b7e51d7f27717ff654f
+SHA1: 72804acf53536f03a1fe484dc431f4f128ca9177
+SHA256: 65220c8d92e5cdc05c07709bd7c6c89bc83c4cd6f3b9a1b61f3f170912ad8817
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.3.2-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.3.2-1_all.deb
+Size: 20898
+MD5sum: 33125c6f6c5a9011a77d9a9eb7e7c67c
+SHA1: dc3609bbb988921cc87bf81c280a87f2ae323aa5
+SHA256: 0d3146751b9ac514a3bfd6763011c1fa380de1c4141844a393857a4d77f04a11
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.3.3-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.3.3-1_all.deb
+Size: 22156
+MD5sum: 18ca06f6763a90af82bea628b9ecd577
+SHA1: 18bd383c208d78f3208ebaa109acad5e716586e7
+SHA256: a77e1266b5aace2dd8993c2e98b9986cc91843d6733e697f8db15c9450ac9461
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.3.4-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.3.4-1_all.deb
+Size: 22622
+MD5sum: 8f66260d600e4a680fee9a9785b0c67b
+SHA1: c652b5723e59d605cede196e70a9d7b5dfa7ea03
+SHA256: d3d222c7baae81593bc1846254f531248122869dbf8d46eb5efb8967ff63648f
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.3.5-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.3.5-1_all.deb
+Size: 22546
+MD5sum: 6a3e59bb4c89ba39269c86b5531e1540
+SHA1: fad988e5038decfae97566560aa5b56bf8cf070f
+SHA256: 182729c5ed76b4dfe4fbdc15150127e0a9d5e8a36a851c3939ff3c58df79dad9
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.4.0-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.4.0-1_all.deb
+Size: 27468
+MD5sum: 1f8b1d2106f2045645ff5effb20e2e98
+SHA1: a061be1bd4440af675804e73be4b9ba671e59a73
+SHA256: af06dbe7ffdefbd234326440274328f574a6b6bd67240fc7703cc7dd09538ae9
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.4.1-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.4.1-1_all.deb
+Size: 27638
+MD5sum: 66ad071f7aba3188c5ee79405d065713
+SHA1: 62da8a186ddf0b11861019a113ceea96d5716f6e
+SHA256: 04e756a936c6bc4ff6f3150a45ac86d465f9c936e2e5f2cacc95c16b542ea56f
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.4.2-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.4.2-1_all.deb
+Size: 27870
+MD5sum: 3c635769cd3bc096c6303d43a597f9fb
+SHA1: a8de3279bd21d1b2d39d99bf071454afbffd6ad8
+SHA256: 2587a6092ead36d9dc06f45fd06895df5431162685109fedd5926e1486338f4e
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.5.0-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.5.0-1_all.deb
+Size: 32572
+MD5sum: a6a232ada518b70955ded468bc8ba0a0
+SHA1: dc94d671e5d19a1b93de44728686403411cba41e
+SHA256: db08cab571aecfc7df1f570fc144277543ae2ad94013e6087ab7ee07c5125bb9
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.5.1-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.5.1-1_all.deb
+Size: 33552
+MD5sum: 35d7e17ce468fc8367bbe5860e19d8aa
+SHA1: 91b19cb7d00a6d63e111eea2da8eb2bea0663d97
+SHA256: eed786b8a8d9ebe486527e7397eca8350245ed32981a4494e1a39b0cdaf6c749
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.5.2-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.5.2-1_all.deb
+Size: 40188
+MD5sum: e3691294154c691e6078fd061abbb9b1
+SHA1: f081b9418e2d0ca5b139e848be75933f5fcad4f9
+SHA256: 3652510e0f061acc76a080ba1b5afa7bf0075dfd34e1b24c02dbc27b1fde0c1d
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/repo
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
+Package: apkm
+Version: 0.5.3-1
+Architecture: all
+Maintainer: APKM Project <apkm@example.invalid>
+Depends: python (>= 3.9), android-tools, gpgv
+Suggests: man
+Filename: ./apkm_0.5.3-1_all.deb
+Size: 40204
+MD5sum: 1bb377359e750df52200cdec2cdc487b
+SHA1: 5426c5ee06ce044b10c736c2cfa2642ce397a3c2
+SHA256: 43cb89b5c781ac61485d9abfeb2e70c3aee04ec09c37761cd9bbfdd7fe1f0f58
+Section: utils
+Priority: optional
+Homepage: https://github.com/villager1314/apkm
+Description: APK repository client and Android installer for Termux
+ Provides apkm and apkg, installed under the standard com.termux prefix.
+
